@@ -6,6 +6,9 @@ David Yates
 Harkaranjeet Singh  
 Jagvir Sodi  
 
+## Scope  
+The Instructor of the Dead will be a 2d platforming game where players assume the role of Dr. Liu in his quest to save the zombie students that are plaguing the school.  Players will defeat enemy students while trying to stay alive and make it to the end of the stage.  Upon getting to the end of the stage, the players “win.”
+
 # Gameplay References:
 
 ## 2d “Run-n-Gun” style
@@ -20,9 +23,6 @@ https://www.youtube.com/watch?v=S8dUbR597C0
 Super Nintendo game “Donkey Kong Country”  
 https://www.youtube.com/watch?v=OuZO4qCLY4o
 
-## Scope  
-The Instructor of the Dead will be a 2d platforming game where players assume the role of Dr. Liu in his quest to save the zombie students that are plaguing the school.  Players will defeat enemy students while trying to stay alive and make it to the end of the stage.  Upon getting to the end of the stage, the players “win.”
-
 # Requirements
 
 ## Gameplay Requirements
@@ -37,19 +37,19 @@ Movement, jumping, abilities that allow progress through the level.
 *ID:GPR2*
 * *Description:* Makes the character jump, with optional double-jump.  Jump with space-bar
 * *Rationale:* Players will need to jump over enemies/obstacles  
-* *Dependencies:* GRP1  
+* *Dependencies:* GPR1  
 
 ### Shooting
 *ID:GPR3*
 * *Description:* Shoots a projectile in the direction the character is facing.  Shoot with the enter key.  
 * *Rationale:* Players will use shooting to defeat enemies in the game.  
-* *Dependencies:* GRP1
+* *Dependencies:* GPR1
 
 ### Aiming
 *ID:GPR4*
 * *Description:* Shoots a projectile up when shooting.  Aim with w for up.
 * *Rationale:* Players will need to shoot objects and enemies above them.
-* *Dependencies:* GRP1, GRP3
+* *Dependencies:* GPR1, GPR3
 
 ### Enemy characters
 *ID:GPR5*
@@ -59,9 +59,9 @@ Movement, jumping, abilities that allow progress through the level.
 
 ### Collision
 *ID:GPR6*
-* *Description:* When a player and an enemy collide, or an enemy and the projectile collide, cause damage to the afflicted parties.  
+* *Description:* When a player and an enemy collide, or the player and a stage hazard collide, or an enemy and the projectile collide, cause damage to the afflicted parties.  
 * *Rationale:* Players will take damage when contacting the enemy, and enemies will take damage when hit by a projectile.  
-* *Dependencies:* GPR3
+* *Dependencies:* GPR3, GPR5
 
 ## UI Requirements
 How the game will represent information to the player.  
@@ -93,7 +93,7 @@ How the game will represent information to the player.
 *ID:UIR5*
 * *Description:* Shows current in-game information to the player such as health, currency, etc.
 * *Rationale:* Gives players ways to view public gameplay information.  
-* *Dependencies:* ___
+* *Dependencies:* GPR6
 
 ### Gameover Screen
 *ID:UIR6*
@@ -125,7 +125,7 @@ Level functions, design, etc.
 *ID:LR4*
 * *Description:* Static or dynamic level hazards to challenge the player.
 * *Rationale:* Levels will have dynamic difficulties to challenge the player in unique ways.
-* *Dependencies:* LR1
+* *Dependencies:* LR1, GPR6
 
 # Future Features
 * Different enemy types
