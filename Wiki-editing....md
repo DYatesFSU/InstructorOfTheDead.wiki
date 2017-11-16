@@ -19,14 +19,15 @@
 
 Movement, jumping, abilities that allow progress through the level.
 
-**Movement**
+ **Movement**
 
 ID:GPR1
 
 * Description: Allows the player character to move through the level. A, D keys to move the character left, right respectively.
 * Rationale: Players need to be able to move around.
 * Dependencies: None.
-* Jumping
+
+ **Jumping**
 
 ID:GPR2
 
