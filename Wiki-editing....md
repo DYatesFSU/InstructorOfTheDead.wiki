@@ -19,7 +19,7 @@
 
 Movement, jumping, abilities that allow progress through the level.
 
-*  **Movement**
+* **Movement**
 
 ID:GPR1
 
