@@ -1,11 +1,11 @@
 # **The Instructor of the Dead**
 
 By: 
-   Ahmed Almansor
-   Caleb Tenney
-   David Yates
-   Harkaranjeet Singh
-   Jagvir Sodi
+   * Ahmed Almansor
+   * Caleb Tenney
+   * David Yates
+   * Harkaranjeet Singh
+   * Jagvir Sodi
 
 ((*Scope*))
 
