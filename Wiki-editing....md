@@ -7,7 +7,7 @@ By:
    * Harkaranjeet Singh
    * Jagvir Sodi
 
-((*Scope*))
+**(Scope)**
 
   The Instructor of the Dead is a 2d platforming game where players assume the role of Dr. Liu in his quest to save the zombie students that are plaguing the school. Player will defeat enemy students while trying to stay alive and make it to the end of the stage. Upon getting to the end of the stages, the players “win.”
 
