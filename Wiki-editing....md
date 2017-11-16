@@ -71,6 +71,7 @@ Dependencies: GPR3, GPR5
 
 
 ### **UI Requirements**
+-----
 
 How the game will represent information to the player.
 
