@@ -56,6 +56,7 @@ Rationale: Players will have to overcome enemies as part of the challenge of the
 Dependencies: None
 
  **Collision**
+
 ID:GPR6
 Description: When a player and an enemy collide, or the player and a stage hazard collide, or an enemy and the projectile collide, cause damage to the afflicted parties.
 Rationale: Players will take damage when contacting the enemy, and enemies will take damage when hit by a projectile.
