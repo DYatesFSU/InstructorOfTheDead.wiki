@@ -70,7 +70,7 @@ Rationale: Players will take damage when contacting the enemy, and enemies will 
 Dependencies: GPR3, GPR5
 
 
-UI Requirements
+### **UI Requirements**
 
 How the game will represent information to the player.
 
