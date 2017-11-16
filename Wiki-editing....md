@@ -66,8 +66,10 @@ ID:GPR6
 Description: When a player and an enemy collide, or the player and a stage hazard collide, or an enemy and the projectile collide, cause damage to the afflicted parties.
 
 Rationale: Players will take damage when contacting the enemy, and enemies will take damage when hit by a projectile.
+
 Dependencies: GPR3, GPR5
-------
+
+
 UI Requirements
 
 How the game will represent information to the player.
