@@ -1,6 +1,6 @@
 ## **The Instructor of the Dead**
 
-## **By:** 
+# **By:** 
    * Ahmed Almansor
    * Caleb Tenney
    * David Yates
