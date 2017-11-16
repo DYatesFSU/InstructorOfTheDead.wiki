@@ -23,9 +23,9 @@ Movement, jumping, abilities that allow progress through the level.
 
 ID:GPR1
 
-* Description: Allows the player character to move through the level. A, D keys to move the character left, right respectively.
-* Rationale: Players need to be able to move around.
-* Dependencies: None.
+Description: Allows the player character to move through the level. A, D keys to move the character left, right respectively.
+Rationale: Players need to be able to move around.
+Dependencies: None.
 
  **Jumping**
 
@@ -34,34 +34,33 @@ ID:GPR2
 Description: Makes the character jump, with optional double-jump. Jump with space-bar
 Rationale: Players will need to jump over enemies/obstacles
 Dependencies: GPR1
-Shooting
 
+ **Shooting**
 ID:GPR3
 
 Description: Shoots a projectile in the direction the character is facing. Shoot with the enter key.
 Rationale: Players will use shooting to defeat enemies in the game.
 Dependencies: GPR1
-Aiming
 
+ **Aiming**
 ID:GPR4
 
 Description: Shoots a projectile up when shooting. Aim with w for up.
 Rationale: Players will need to shoot objects and enemies above them.
 Dependencies: GPR1, GPR3
-Enemy characters
 
+ **Enemy characters**
 ID:GPR5
-
 Description: Enemies that will attempt to impede the player character.
 Rationale: Players will have to overcome enemies as part of the challenge of the game.
 Dependencies: None
-Collision
 
+ **Collision**
 ID:GPR6
-
 Description: When a player and an enemy collide, or the player and a stage hazard collide, or an enemy and the projectile collide, cause damage to the afflicted parties.
 Rationale: Players will take damage when contacting the enemy, and enemies will take damage when hit by a projectile.
 Dependencies: GPR3, GPR5
+------
 UI Requirements
 
 How the game will represent information to the player.
