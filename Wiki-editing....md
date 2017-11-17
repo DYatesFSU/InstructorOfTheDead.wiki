@@ -161,6 +161,9 @@ Rationale: Levels will have dynamic difficulties to challenge the player in uniq
 Dependencies: LR1, GPR6
 Future Features
 
+### **System Requirements**
+
+Unreal Engine, EPIC Games Launcher.
 -----
 Different enemy types
 Bosses
