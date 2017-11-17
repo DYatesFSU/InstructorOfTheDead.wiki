@@ -80,7 +80,7 @@ Dependencies: GPR4, GPR6
 
 
 ### **UI Requirements**
------
+
 
 Representation of the Game:
 
