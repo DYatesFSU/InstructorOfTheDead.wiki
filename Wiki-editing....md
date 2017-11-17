@@ -14,13 +14,13 @@
 
 # Requirements
 
-### **Functional requirements:**
+## **Functional requirements:**
 ---
-#### **Gameplay Requirements**
+### **Gameplay Requirements:**
 
 Movement, jumping, abilities that allow progress through the level.
 
-##### **Movement**
+#### **Movement**
 
  ID:GPR1
 
