@@ -16,7 +16,7 @@
 
 ### **Functional requirements:**
 ---
-### **Gameplay Requirements**
+#### **Gameplay Requirements**
 
 Movement, jumping, abilities that allow progress through the level.
 
