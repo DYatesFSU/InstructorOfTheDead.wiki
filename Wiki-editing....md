@@ -125,7 +125,7 @@ Rationale: Gives the player information that the game has ended.
 Dependencies: UIR1, GPR6
 
 ### **Level Requirements**
------
+
 Level functions, design, etc.
 
 **Level stage**
