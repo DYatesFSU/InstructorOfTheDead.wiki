@@ -126,8 +126,8 @@ Dependencies: GPR6
 
 ID:UIR6
 
-Description: Shows a splash screen that the gameplay has ended. Leads back into the main menu.
-Rationale: Gives the player information that the game has ended.
+Description: Shows a splash screen that the gameplay has ended. Leads back into the main Level.
+Rationale: Gives the player information that the game has ended, and introduce two options: Play again and End.
 Dependencies: UIR1, GPR6
 
 ### **Level Requirements**
@@ -169,7 +169,7 @@ Future Features
 
 
 -----
-Different enemy types
+Different enemy types:
 Bosses
 Powerups
 Increased level count
