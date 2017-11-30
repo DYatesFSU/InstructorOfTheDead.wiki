@@ -1,1 +1,1 @@
-[[images/Wiki SD.jpg]]
+[[images/Wiki_SD.jpg]]
