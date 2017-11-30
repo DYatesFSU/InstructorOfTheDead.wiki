@@ -159,13 +159,34 @@ Future Features
 
 ## **NON-Functional requirements:**
 
+**Frame Rates**
+
+ID:NFR1
+
+Description: Frame rates are how fast the game updates information on the screen
+Rationale: Frame rates must be consistent to allow the player to stay up to date with the game and to increase responsiveness
+Dependencies: None
+
+**Input Responsiveness**
+
+ID:NFR2
+
+Description: How fast inputs by the player are registered and responded to by the game
+Rationale: The player must feel like their inputs are being responded to in real-time to allow them to play the game.
+Dependencies: NFR1
+
+**Graphical Fedelity**
+
+ID:NFR3
+
+Description: The sharpness of the visual representation of what is happening within the game.
+Rationale: The better the graphics, the more visually appealing the game is to the player.
+Dependencies: NFR1
+
 ### **System Requirements**
 
 - Unreal Engine, EPIC Games Launcher.
 
+Future Features
 - Android OS for mobile version.
 
-### **Improved graphics**
-
-- Enhancing the quality of graphics by lowering the image quality.
-- Adding cool sprites to the character and the enemies. 
