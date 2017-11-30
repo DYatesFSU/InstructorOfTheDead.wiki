@@ -62,17 +62,6 @@ Dependencies: GPR1, GPR4
 
 ### **UI Requirements**
 
-
-Representation of the Game:
-
-**Main Menu**
-
-ID:UIR1
-
-Description: Main Menu will allow the user to choose new game, stage select, mobile bonus, or quit the game.
-Rationale: Player will need to be able to navigate to the desired screen of the game.
-Dependencies: None
-
 **Enemy characters**
 
 ID:GPR6
@@ -80,8 +69,9 @@ ID:GPR6
 Description: Enemies that will attempt to impede the player character.
 Rationale: Players will have to overcome enemies as part of the challenge of the game.
 Dependencies: None
+Types of enemy: 4 different enemy types.
 
- **Collision**
+**Collision**
 
 ID:GPR7
 
@@ -100,6 +90,14 @@ Unreal Engine, EPIC Games Launcher.
 Android OS for mobile version.
 
 **Improved graphics**
+
+**Main Menu**
+
+ID:UIR1
+
+Description: Main Menu will allow the user to choose new game, stage select, mobile bonus, or quit the game.
+Rationale: Player will need to be able to navigate to the desired screen of the game.
+Dependencies: None.
 
 **Intro Cinematic**
 
@@ -170,15 +168,3 @@ Rationale: Levels will have dynamic difficulties to challenge the player in uniq
 Dependencies: LR1, GPR6
 Future Features
 
-
-
-
------
-Different enemy types:
-Bosses
-Powerups
-Increased level count
-Increased integration of 
-
-Story
-Enemy spawner
