@@ -73,13 +73,6 @@ Description: Main Menu will allow the user to choose new game, stage select, mob
 Rationale: Player will need to be able to navigate to the desired screen of the game.
 Dependencies: None
 
-## **NON-Functional requirements:**
-
-### **System Requirements**
-
-Unreal Engine, EPIC Games Launcher.
-
-
 **Enemy characters**
 
 ID:GPR6
@@ -98,7 +91,15 @@ Rationale: Players will take damage when contacting the enemy, and enemies will 
 
 Dependencies: GPR4, GPR6
 
+## **NON-Functional requirements:**
 
+### **System Requirements**
+
+Unreal Engine, EPIC Games Launcher.
+
+Android OS for mobile version.
+
+**Improved graphics**
 
 **Intro Cinematic**
 
@@ -170,12 +171,14 @@ Dependencies: LR1, GPR6
 Future Features
 
 
+
+
 -----
 Different enemy types:
 Bosses
 Powerups
 Increased level count
-Increased integration of mobile app
-Improved graphics
+Increased integration of 
+
 Story
 Enemy spawner
