@@ -60,8 +60,6 @@ Description: Shoots a projectile up when shooting. Aim with w for up.
 Rationale: Players will need to shoot objects and enemies above them.
 Dependencies: GPR1, GPR4
 
-### **UI Requirements**
-
 **Enemy characters**
 
 ID:GPR6
@@ -90,6 +88,8 @@ Unreal Engine, EPIC Games Launcher.
 Android OS for mobile version.
 
 **Improved graphics**
+
+### **UI Requirements**
 
 **Main Menu**
 
@@ -167,4 +167,3 @@ Description: Static or dynamic level hazards to challenge the player.
 Rationale: Levels will have dynamic difficulties to challenge the player in unique ways.
 Dependencies: LR1, GPR6
 Future Features
-
