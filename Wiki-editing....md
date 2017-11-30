@@ -78,17 +78,6 @@ Description: When a player and an enemy collide, or the player and a stage hazar
 Rationale: Players will take damage when contacting the enemy, and enemies will take damage when hit by a projectile.
 
 Dependencies: GPR4, GPR6
-
-## **NON-Functional requirements:**
-
-### **System Requirements**
-
-Unreal Engine, EPIC Games Launcher.
-
-Android OS for mobile version.
-
-**Improved graphics**
-
 ### **UI Requirements**
 
 **Main Menu**
@@ -167,3 +156,14 @@ Description: Static or dynamic level hazards to challenge the player.
 Rationale: Levels will have dynamic difficulties to challenge the player in unique ways.
 Dependencies: LR1, GPR6
 Future Features
+
+## **NON-Functional requirements:**
+
+### **System Requirements**
+
+Unreal Engine, EPIC Games Launcher.
+
+Android OS for mobile version.
+
+**Improved graphics**
+
