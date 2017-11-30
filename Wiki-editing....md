@@ -165,5 +165,5 @@ Unreal Engine, EPIC Games Launcher.
 
 Android OS for mobile version.
 
-***Improved graphics***
+### **Improved graphics**
 
