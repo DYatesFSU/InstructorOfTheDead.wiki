@@ -167,3 +167,5 @@ Android OS for mobile version.
 
 ### **Improved graphics**
 
+- Enhancing the quality of graphics by lowering the image quality.
+- Adding cool sprites to the character and the enemies. 
