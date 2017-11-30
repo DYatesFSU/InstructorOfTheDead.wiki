@@ -16,12 +16,6 @@
 
 ## **Functional requirements:**
 
-
-### **System Requirements**
-
-Unreal Engine, EPIC Games Launcher.
-
-
 ### **Gameplay Requirements:**
 
 Movement, jumping, abilities that allow progress through the level.
@@ -66,7 +60,27 @@ Description: Shoots a projectile up when shooting. Aim with w for up.
 Rationale: Players will need to shoot objects and enemies above them.
 Dependencies: GPR1, GPR4
 
- **Enemy characters**
+### **UI Requirements**
+
+
+Representation of the Game:
+
+**Main Menu**
+
+ID:UIR1
+
+Description: Main Menu will allow the user to choose new game, stage select, mobile bonus, or quit the game.
+Rationale: Player will need to be able to navigate to the desired screen of the game.
+Dependencies: None
+
+## **NON-Functional requirements:**
+
+### **System Requirements**
+
+Unreal Engine, EPIC Games Launcher.
+
+
+**Enemy characters**
 
 ID:GPR6
 
@@ -85,18 +99,6 @@ Rationale: Players will take damage when contacting the enemy, and enemies will 
 Dependencies: GPR4, GPR6
 
 
-### **UI Requirements**
-
-
-Representation of the Game:
-
-**Main Menu**
-
-ID:UIR1
-
-Description: Main Menu will allow the user to choose new game, stage select, mobile bonus, or quit the game.
-Rationale: Player will need to be able to navigate to the desired screen of the game.
-Dependencies: None
 
 **Intro Cinematic**
 
