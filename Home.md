@@ -37,7 +37,7 @@ Rationale: Player need to be able to move around.
 Dependencies: GPR1.
 
  **Jumping**
-.
+
 ID:GPR3
 
 Description: Makes the character jump, with optional double-jump. Jump with space-bar
