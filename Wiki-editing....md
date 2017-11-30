@@ -161,11 +161,13 @@ Future Features
 
 ### **System Requirements**
 
-Unreal Engine, EPIC Games Launcher.
+- Unreal Engine, EPIC Games Launcher.
 
-Android OS for mobile version.
+- Android OS for mobile version.
 
 ### **Improved graphics**
 
 - Enhancing the quality of graphics by lowering the image quality.
 - Adding cool sprites to the character and the enemies. 
+
+[[images/Wiki_sd2.png]]
