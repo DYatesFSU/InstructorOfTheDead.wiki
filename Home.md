@@ -2,11 +2,10 @@
 
 ## **By** 
 
-   * Ahmed Almansor
+   * Sean Raborg
+   * Harkaranjeet Singh
    * Caleb Tenney
    * David Yates
-   * Harkaranjeet Singh
-   * Jagvir Sodi
 
 ## **Scope**
 
